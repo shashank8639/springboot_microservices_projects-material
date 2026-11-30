@@ -56,3 +56,10 @@ Click the links below to view or download the Spring Framework PDF notes.
 
 18. [DataJPA Pagination & Sorting ](springcourse_material/18_DataJPA_Pagination_and_Sorting.pdf)
 
+## [Part 3 Spring Data JPA Interview Questions](springcourse_material/Spring_Data_JPA_Interview_Questions.pdf)  
+
+18. [DataJPA Pagination & Sorting ](springcourse_material/18_Product_Catalogue_Pagination_Sorting_Notes.pdf)  
+
+### Mon 30 Nov  
+19. [Data JPA One to One & One2Many](springcourse_material/19_JPA_1to1_1toMany_Notes.pdf)  
+[Projects of ORM Relationships](orm_relationship_projects)
