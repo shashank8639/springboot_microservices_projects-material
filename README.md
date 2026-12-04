@@ -68,3 +68,6 @@ Click the links below to view or download the Spring Framework PDF notes.
 
 ### Dec 3 Thursday Update OneToMany Revised with New Classes (Cart, CartItem, Product)
 [Projects of ORM Relationships](orm_relationship_projects/3_cart_products_one2many)
+
+### Dec 4 Friday ManyToMany 
+[Projects of ORM Relationships](orm_relationship_projects/4_user_role_spboot)
