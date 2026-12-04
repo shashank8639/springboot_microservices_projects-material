@@ -61,5 +61,10 @@ Click the links below to view or download the Spring Framework PDF notes.
 18. [DataJPA Pagination & Sorting ](springcourse_material/18_Product_Catalogue_Pagination_Sorting_Notes.pdf)  
 
 ### Mon 30 Nov  
-19. [Data JPA One to One & One2Many](springcourse_material/19_JPA_1to1_1toMany_Notes.pdf)  
+19. [Data JPA One to One & One2Many](springcourse_material/19_JPA_1to1_1toMany_Notes.pdf) 
+ 
+### Dec 2 Update OneToMany
 [Projects of ORM Relationships](orm_relationship_projects)
+
+### Dec 2 Update OneToMany Revised with New Classes (Cart, CartItem, Product)
+[Projects of ORM Relationships](orm_relationship_projects/3_cart_products_one2many)
