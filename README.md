@@ -59,7 +59,7 @@ Click the links below to view or download the Spring Framework PDF notes.
 ## [Part 3 Spring Data JPA Interview Questions](springcourse_material/Spring_Data_JPA_Interview_Questions.pdf)  
 
 ### Mon 30 Nov  
-19. [Data JPA One to One & One2Many](springcourse_material/19_JPA_1to1_1toMany_Notes.pdf) 
+19. [Data JPA One to One & One2Many](springcourse_material/19_JPA_1to1_1toMany_notes.pdf) 
  
 ### Dec 2 Update OneToMany
 [One to many](orm_relationship_projects)
@@ -77,5 +77,5 @@ Click the links below to view or download the Spring Framework PDF notes.
 21. [ (Compulsory) OSIV](springcourse_material/20_OSIV_Lazy_Loading_and_Fetch_Join.pdf)  
 
 ## Notes diff between JOIN vs JOIN FETCH 
-22. [ (Compulsory) JOIN VS JOIN FETCH](springcourse_material/20_JPQL_JOIN_VS_JOIN_FETCH.pdf) 
+22. [ (Compulsory) JOIN VS JOIN FETCH](springcourse_material/21_JPQL_JOIN_VS_JOIN_FETCH.pdf) 
 
