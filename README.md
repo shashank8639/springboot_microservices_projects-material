@@ -77,5 +77,5 @@ Click the links below to view or download the Spring Framework PDF notes.
 21. [ (Compulsory) OSIV](springcourse_material/20_OSIV_Lazy_Loading_and_Fetch_Join.pdf)  
 
 ## Notes diff between JOIN vs JOIN FETCH 
-22. [ (Compulsory) JOIN VS JOIN FETCH](springcourse_material/21_JPQL_JOIN_VS_JOIN_FETCH.pdf) 
+22. [ (Compulsory) JOIN VS JOIN FETCH](springcourse_material/21_JPQL_JOIN_vs_JOIN_FETCH.pdf) 
 
