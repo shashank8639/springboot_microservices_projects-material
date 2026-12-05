@@ -58,16 +58,24 @@ Click the links below to view or download the Spring Framework PDF notes.
 
 ## [Part 3 Spring Data JPA Interview Questions](springcourse_material/Spring_Data_JPA_Interview_Questions.pdf)  
 
-18. [DataJPA Pagination & Sorting ](springcourse_material/18_Product_Catalogue_Pagination_Sorting_Notes.pdf)  
-
 ### Mon 30 Nov  
 19. [Data JPA One to One & One2Many](springcourse_material/19_JPA_1to1_1toMany_Notes.pdf) 
  
 ### Dec 2 Update OneToMany
-[Projects of ORM Relationships](orm_relationship_projects)
+[One to many](orm_relationship_projects)
 
 ### Dec 3 Thursday Update OneToMany Revised with New Classes (Cart, CartItem, Product)
-[Projects of ORM Relationships](orm_relationship_projects/3_cart_products_one2many)
+[One to many revised](orm_relationship_projects/3_cart_products_one2many)
 
 ### Dec 4 Friday ManyToMany 
-[Projects of ORM Relationships](orm_relationship_projects/4_user_role_spboot)
+[Many to Many](orm_relationship_projects/4_user_role_spboot)  
+
+### Dec 5 Saturday OneToMany (LAZY implemented and @Transactional with JPQL)
+[ONe to many ](orm_relationship_projects/5_cart_item_one2many)
+
+## Notes on Open-in-view (PERSISTENCE CONTEXT[Hibernate])
+21. [ (Compulsory) OSIV](springcourse_material/20_OSIV_Lazy_Loading_and_Fetch_Join.pdf)  
+
+## Notes diff between JOIN vs JOIN FETCH 
+22. [ (Compulsory) JOIN VS JOIN FETCH](springcourse_material/20_JPQL_JOIN_VS_JOIN_FETCH.pdf) 
+
