@@ -80,5 +80,6 @@ Click the links below to view or download the Spring Framework PDF notes.
 22. [ (Compulsory) JOIN VS JOIN FETCH](springcourse_material/21_JPQL_JOIN_vs_JOIN_FETCH.pdf) 
 
 ## Dec 7 Monday Notes MVC architecture
-23. [ Spring MVC notes](springcourse_material/22_Spring_Web_MVC_Notes.pdf) 
-   [ MVC project SpringBoot ](7_user_mvc_spboot) 
+23. [ Spring MVC notes](springcourse_material/22_Spring_Web_MVC_Notes.pdf)  
+
+[ MVC project SpringBoot ](7_user-mvc-spboot) 
