@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	
+	<head>
+		<title>User Management</title>
+	</head>
+
+	<body>
+		
+		<h1>Add New User</h1>
+		
+		<form
+		th:action="@{/users/save}"
+		th:object="${user}"
+		method="post">
+			
+			Name<input type="text" th:field="*{name}"> <br><br>
+			Email<input type="email" th:field="*{email}"> <br><br>
+			City<input type="text" th:field="*{city}"> <br><br>
+			
+			<br><br>
+			<button type="submit">
+				Save user
+			</button>
+		</form>
+		
+		<a th:href="@{/users}">
+			Back to users
+		</a>
+		
+	</body>
+	
+</html>
+		
