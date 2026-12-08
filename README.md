@@ -82,4 +82,7 @@ Click the links below to view or download the Spring Framework PDF notes.
 ## Dec 7 Monday Notes MVC architecture
 23. [ Spring MVC notes](springcourse_material/22_Spring_Web_MVC_Notes.pdf)  
 
-[ MVC project SpringBoot ](7_user-mvc-spboot) 
+[ MVC project SpringBoot ](7_user-mvc-spboot)  
+
+## Dec 8 Tuesday notes
+24. [Spring MVC project Steps](springcourse_material/23_Spring_MVC_User_CRUD_Notes.pdf)  
