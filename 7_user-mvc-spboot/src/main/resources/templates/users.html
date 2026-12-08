@@ -28,18 +28,20 @@
 			</thead>
 			
 			<tbody>
-				<tr th:each="user:  ${users}">
+				<tr th:each="user:  ${usersList}">
 					<td th:text="${user.id}"></td>
 					<td th:text="${user.name}"></td>
 					<td th:text="${user.email}"></td>
 					<td th:text="${user.city}"></td>
 					<td>
-						<a th:href="@{/users/edit/{id}}">
+						<a th:href="@{/users/edit/{id} 
+											(id= ${user.id})}">
 							Edit
 						</a>
 						
 						<form 
-						th:action="@{/users/delete/{id}}"
+						th:action="@{/users/delete/{id}
+										(id= ${user.id})}"
 						method="post"
 						style="display:inline">
 						

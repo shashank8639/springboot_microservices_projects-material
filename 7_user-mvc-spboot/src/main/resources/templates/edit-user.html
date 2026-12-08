@@ -10,7 +10,8 @@
 		<h1>Update User details</h1>
 		
 		<form
-		th:action="@{/users/update/{id}"
+		th:action="@{/users/update/{id}
+		              (id=${user.id}) }"
 		th:object="${user}"
 		method="post">
 			

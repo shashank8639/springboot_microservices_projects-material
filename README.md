@@ -85,4 +85,7 @@ Click the links below to view or download the Spring Framework PDF notes.
 [ MVC project SpringBoot ](7_user-mvc-spboot)  
 
 ## Dec 8 Tuesday notes
-24. [Spring MVC project Steps](springcourse_material/23_Spring_MVC_User_CRUD_Notes.pdf)  
+24. [Spring MVC project Steps](springcourse_material/23_Spring_MVC_User_CRUD_Notes.pdf)   
+
+## Dec 8 Tuesday Assignment  
+24. [Spring MVC project Assignment](springcourse_material/User_Address_MVC_Assignment.pdf)  
