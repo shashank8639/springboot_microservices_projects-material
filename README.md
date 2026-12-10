@@ -89,3 +89,6 @@ Click the links below to view or download the Spring Framework PDF notes.
 
 ## Dec 8 Tuesday Assignment  
 24. [Spring MVC project Assignment](springcourse_material/User_Address_MVC_Assignment.pdf)  
+
+## Dec 10 Application.yml file Working code (Missed @Component)
+25. [Spring MVC project with Yaml file](7_user-mvc-spboot)    

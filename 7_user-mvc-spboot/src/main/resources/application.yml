@@ -1,0 +1,26 @@
+
+# application.yml
+spring:
+  application:
+    name: user-mvc
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/mvcdb
+    username: root
+    password: '$Rootmebt9'  
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    open-in-view: false
+
+myapp:
+  name: "user-mvc app"
+  timeout: 30s
+  retry-count: 3
+  servers:
+    - host: "192.168.1.10"
+      port: 8080
+    - host: "192.178.2.11"
+      port: 8081
+
