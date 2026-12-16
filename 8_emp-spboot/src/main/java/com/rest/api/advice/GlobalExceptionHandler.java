@@ -1,0 +1,27 @@
+package com.rest.api.advice;
+
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.ExceptionHandler;
+import org.springframework.web.bind.annotation.RestControllerAdvice;
+
+import com.rest.api.exception.EmailAlreadyExistsException;
+import com.rest.api.exception.ResourceNotFoundException;
+
+@RestControllerAdvice
+public class GlobalExceptionHandler {
+
+	@ExceptionHandler(ResourceNotFoundException.class)
+	public ResponseEntity<String> handleResourceNotFoundException(ResourceNotFoundException exception) {
+
+		return ResponseEntity.status(HttpStatus.NOT_FOUND)
+							 .body(exception.getMessage());
+	}
+	
+	@ExceptionHandler(EmailAlreadyExistsException.class)
+	public ResponseEntity<String> handleEmailAlreadyExistsException(EmailAlreadyExistsException exception) {
+
+		return ResponseEntity.status(HttpStatus.CONFLICT)
+							 .body(exception.getMessage());
+	}
+}

@@ -98,3 +98,10 @@ Click the links below to view or download the Spring Framework PDF notes.
 
 26. [REST API introduction notes](springcourse_material/25_REST_API_Introduction_Notes.pdf)   
 
+26. [ResponseEntity and headers notes](springcourse_material/27_HTTP_Headers_and_ResponseEntity.pdf)  
+
+## Dec 14 Monday
+27. [CustomException & GlobalExceptionHandling notes](springcourse_material/28_Custom_Exceptions_and_Global_Exception_Handler.pdf)  
+
+## Dec 15 Tuesday
+27. [DTO intro and MapStruct notes](springcourse_material/29_Spboot_DTO_Validation_and_MapStruct_Notes.pdf)  
