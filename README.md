@@ -105,3 +105,7 @@ Click the links below to view or download the Spring Framework PDF notes.
 
 ## Dec 15 Tuesday
 27. [DTO intro and MapStruct notes](springcourse_material/29_Spboot_DTO_Validation_and_MapStruct_Notes.pdf)  
+
+## Dec 16 Wed
+27. [Swagger OpenAPI documention](springcourse_material/29_Spboot_DTO_Validation_and_MapStruct_Notes.pdf)  
+[Code ](https://github.com/shashank8639/springboot_microservices_projects-material/tree/main/9_product-api/src/main/java/com/example/product_api/config/OpenApiConfig.java)    
