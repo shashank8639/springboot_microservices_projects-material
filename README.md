@@ -115,8 +115,8 @@ Click the links below to view or download the Spring Framework PDF notes.
 [Code ](https://github.com/shashank8639/springboot_microservices_projects-material/tree/main/9_product-api/src/main/java/com/example/product_api/service/ProductVersionView.java)  
 
 ## Interview Questions with Ans
-[Part 1 Fundamentals](springcourse_material/Spring_Boot_Interview_Part_1_Fundamentals_and_JPA.pdf.pdf)  
-[Part 2 Associations and Transactions](springcourse_material/Spring_Boot_Interview_Part_2_Associations_and_Transactions.pdf.pdf)  
-[Part 3 MVC and Rest API](springcourse_material/Spring_Boot_Interview_Part_3_MVC_and_REST_API.pdf.pdf)  
+[Part 1 Fundamentals](springcourse_material/Spring_Boot_Interview_Part_1_Fundamentals_and_JPA.pdf)  
+[Part 2 Associations and Transactions](springcourse_material/Spring_Boot_Interview_Part_2_Associations_and_Transactions.pdf)  
+[Part 3 MVC and Rest API](springcourse_material/Spring_Boot_Interview_Part_3_MVC_and_REST_API.pdf)  
 
 
