@@ -21,6 +21,7 @@ and interview preparation materials.
 - [JPA Relationships & Transactions](#-module-5-jpa-relationships--transactions)
 - [Spring Web MVC](#-module-6-spring-web-mvc)
 - [REST API Development](#-module-7-rest-api-development)
+- [JUnit Testing](#-module-8-junit-testing)
 - [Compulsory Revision Topics](#-compulsory-revision-topics)
 - [Practical Projects](#-practical-projects)
 - [Assignments](#-assignments)
@@ -110,6 +111,7 @@ and interview preparation materials.
 | Date | Day | Topics Covered | Resources |
 | :--- | :--- | :--- | :--- |
 | 30 Nov 2026 | Monday | One-to-One & One-to-Many Relationships | [PDF Notes](springcourse_material/19_JPA_1to1_1toMany_notes.pdf) |
+| 04 Dec 2026 | Friday | Many-to-Many Relationships Notes| [PDF Notes](springcourse_material/JPA_ManyToMany_Relationshipe_notes.pdf) |
 | 02 Dec 2026 | Wednesday | One-to-Many Relationship – Implementation | [Project Code](orm_relationship_projects) |
 | 03 Dec 2026 | Thursday | One-to-Many – Cart, CartItem & Product | [Project Code](orm_relationship_projects/3_cart_products_one2many) |
 | 04 Dec 2026 | Friday | Many-to-Many – User & Role | [Project Code](orm_relationship_projects/4_user_role_spboot) |
@@ -184,6 +186,54 @@ and interview preparation materials.
 | Swagger & OpenAPI Configuration | [View OpenApiConfig.java](https://github.com/shashank8639/springboot_microservices_projects-material/tree/main/9_product-api/src/main/java/com/example/product_api/config/OpenApiConfig.java) |
 | API Versioning | [View ProductVersionView.java](https://github.com/shashank8639/springboot_microservices_projects-material/tree/main/9_product-api/src/main/java/com/example/product_api/service/ProductVersionView.java) |
 | Complete Product REST API Project | [View Project](9_product-api) |
+
+---
+
+## 📘 Module 8: JUnit Testing
+
+### JUnit – Tests Implemented with a Simple Java Class
+
+| Date | Day | Topics Covered | Resources |
+| :--- | :--- | :--- | :--- |
+| 23 Dec 2026 | Wednesday | Introduction to Unit Testing & JUnit Noes | [Junit Notes](springcourse_material/JUnit_Jupiter_Unit_Testing_Notes.pdf) |
+| 23 Dec 2026 | Wednesday | Introduction to Unit Testing & JUnit | [Project Code](10_java_unit_test/) |
+
+### Concepts Covered
+
+- Introduction to Unit Testing
+- Need for Unit Testing
+- JUnit Framework
+- Writing Test Cases for Simple Java Classes
+- Expected Result vs Actual Result
+- JUnit Annotations
+- Assertion Methods
+- Testing Exceptions
+
+### JUnit Annotations & Assertion Methods
+
+| Annotation / Method | Purpose |
+| :--- | :--- |
+| `@Test` | Identifies a test method |
+| `@BeforeEach` | Executes before every test |
+| `@AfterEach` | Executes after every test |
+| `@BeforeAll` | Executes once before all tests |
+| `@AfterAll` | Executes once after all tests |
+| `@Disabled` | Temporarily disables a test |
+| `assertEquals()` | Compares expected and actual values |
+| `assertTrue()` | Verifies a true condition |
+| `assertFalse()` | Verifies a false condition |
+| `assertNotNull()` | Verifies that an object is not null |
+| `assertThrows()` | Verifies an expected exception |
+
+### Practical Implementation
+
+[JUnit Tests Implemented with a Simple Java Class](10_java_unit_test/)
+
+> [!NOTE]
+> JUnit is initially implemented using a simple Core Java project
+> to understand unit testing independently of Spring Boot.
+
+---
 
 ### Important Concepts
 
@@ -299,6 +349,21 @@ documentation, DTO mapping and versioning.
 
 ---
 
+### Project 05 – Java Unit Testing with JUnit
+
+**Class Date:** 23 December 2026 – Wednesday
+
+**Technology Stack:** Core Java and JUnit 5.
+
+**Objective:** Understand how individual Java methods can be
+tested automatically using JUnit.
+
+| Resource | Link |
+| :--- | :--- |
+| Complete JUnit Project | [View Source Code](10_java_unit_test/) |
+
+---
+
 ## 📝 Assignments
 
 ### Assignment 01 – User & Address Management System
@@ -357,8 +422,9 @@ documentation, DTO mapping and versioning.
 | 05 | JPA Relationships & Transactions | Completed |
 | 06 | Spring Web MVC | Completed |
 | 07 | REST API Development | Completed |
-| 08 | Microservices Architecture | Upcoming |
-
+| 08 | JUnit Testing | In Progress |
+| 09 | Spring Boot Testing & Mockito | Upcoming |
+| 10 | Microservices Architecture | Upcoming |
 ---
 
 ## 📂 Course Resources
@@ -370,10 +436,11 @@ documentation, DTO mapping and versioning.
 | [Spring MVC Project](7_user-mvc-spboot/) | User Management System |
 | [REST API Project](9_product-api/) | Product REST API implementation |
 | [Complete GitHub Repository](https://github.com/shashank8639/springboot_microservices_projects-material) | All course materials and projects |
+| [Java Unit Testing Project](10_java_unit_test/) | JUnit annotations, assertions and test cases |
 
 ---
 
-**Last Updated:** 17 December 2026
+**Last Updated:** 23 December 2026
 
 *Understand the architecture. Implement the concepts. Build enterprise applications.*
 
