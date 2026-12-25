@@ -198,7 +198,7 @@ and interview preparation materials.
 | 23 Dec 2026 | Wednesday | Introduction to Unit Testing & JUnit Noes | [Junit Notes](springcourse_material/JUnit_Jupiter_Unit_Testing_Notes.pdf) |
 | 23 Dec 2026 | Wednesday | Introduction to Unit Testing & JUnit | [Project Code](10_java_unit_test/) |
 | 24 Dec 2026 | Thursday | Unit Testing & Mockito | [Project Code](https://github.com/shashank8639/springboot_microservices_projects-material/tree/main/10_java_unit_test/src/com/mockito/demo) |
-| 25 Dec 2026 | Friday | WebAPITesting with Unit Testing & Mockito | [Project Code](https://github.com/shashank8639/springboot_microservices_projects-material/tree/main/4_emp_datajpa_spboot/src/test) |
+| 25 Dec 2026 | Friday | WebAPITesting with Unit Testing & Mockito | [Project Code](https://github.com/shashank8639/springboot_microservices_projects-material/tree/main/4_emp_datajpa_spboot/src/test/com/data/jpa) |
 
 ### Concepts Covered
 
