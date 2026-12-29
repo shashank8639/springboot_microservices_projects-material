@@ -1,0 +1,40 @@
+spring:
+  application:
+    name: spring-aop-bank
+
+  datasource:
+    url: jdbc:h2:mem:aopbank;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+  sql:
+    init:
+      mode: always
+
+  aop:
+    proxy-target-class: true
+
+logging:
+  root: INFO
+  com.example.aopbank: INFO
+
+  file:
+    name: logs/banking.log
+
+  pattern:
+    console: "%d{HH:mm:ss:SSS} %-5level %logger{30} - %msg%n"
+
+  logback:
+    rollingpolicy:
+      max-file-size: 10MB
+      max-history: 30
+      total-size-cap: 1GB
+      clean-history-on-start: true
+
+

@@ -22,6 +22,7 @@ and interview preparation materials.
 - [Spring Web MVC](#-module-6-spring-web-mvc)
 - [REST API Development](#-module-7-rest-api-development)
 - [JUnit Testing](#-module-8-junit-testing)
+- [Spring AOP](#-module-9-Spring-AOP)
 - [Compulsory Revision Topics](#-compulsory-revision-topics)
 - [Practical Projects](#-practical-projects)
 - [Assignments](#-assignments)
@@ -238,6 +239,14 @@ and interview preparation materials.
 
 ---
 
+## 📘 Module 9: Spring AOP
+
+| Date | Day | Topics Covered | Notes | Source Code |
+| :--- | :--- | :--- | :--- | :--- |
+| 29 Dec 2026 | Tuesday | Introduction to Logging (Slf4j) and AOP | [Logging & AOP notes](springcourse_material/Spring_AOP_and_Logging_Notes.pdf) | [Project Code](https://github.com/shashank8639/springboot_microservices_projects-material/tree/main/11_spring-aop-bank/src/main/java/com/example/aopbank/aspect) |
+
+---
+
 ### Important Concepts
 
 - REST Architecture
@@ -425,8 +434,8 @@ tested automatically using JUnit.
 | 05 | JPA Relationships & Transactions | Completed |
 | 06 | Spring Web MVC | Completed |
 | 07 | REST API Development | Completed |
-| 08 | JUnit Testing | In Progress |
-| 09 | Spring Boot Testing & Mockito | Upcoming |
+| 08 | JUnit Testing | Completed |
+| 09 | Spring Boot Testing & Mockito | Completed |
 | 10 | Microservices Architecture | Upcoming |
 ---
 

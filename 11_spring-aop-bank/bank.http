@@ -1,0 +1,66 @@
+### 01 - Baseline account
+GET http://localhost:8080/api/demo/without-aop/accounts/1
+
+### 02 - Baseline balance
+GET http://localhost:8080/api/demo/without-aop/accounts/1/balance
+
+### 03 - With AOP account
+GET http://localhost:8080/api/accounts/1
+
+### 04 - With AOP balance
+GET http://localhost:8080/api/accounts/1/balance
+
+### 05 - Missing account (404)
+GET http://localhost:8080/api/accounts/999
+
+### 06 - All accounts
+GET http://localhost:8080/api/accounts
+
+### 07 - Successful transfer (200)
+POST http://localhost:8080/api/transfers
+Content-Type: application/json
+
+{
+  "fromAccountId": 1,
+  "toAccountId": 2,
+  "amount": 1000,
+  "simulateFailure": false
+}
+
+### 08 - Verify balances after transfer
+GET http://localhost:8080/api/accounts
+
+### 09 - Insufficient balance (409)
+POST http://localhost:8080/api/transfers
+Content-Type: application/json
+
+{
+  "fromAccountId": 1,
+  "toAccountId": 2,
+  "amount": 20000,
+  "simulateFailure": false
+}
+
+### 10 - Forced failure after debit (500, intentional)
+POST http://localhost:8080/api/transfers
+Content-Type: application/json
+
+{
+  "fromAccountId": 1,
+  "toAccountId": 2,
+  "amount": 1000,
+  "simulateFailure": true
+}
+
+### 11 - Verify rollback
+GET http://localhost:8080/api/accounts
+
+### 12 - Inspect Spring proxy
+GET http://localhost:8080/api/demo/proxy
+
+### 13 - External transaction (true)
+GET http://localhost:8080/api/demo/transaction/external
+
+### 14 - Self-invocation (false)
+GET http://localhost:8080/api/demo/transaction/self-invocation
+
