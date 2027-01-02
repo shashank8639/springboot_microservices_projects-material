@@ -3,6 +3,7 @@ package com.example.aopbank.aspect;
 import org.aspectj.lang.JoinPoint;
 import org.aspectj.lang.ProceedingJoinPoint;
 import org.aspectj.lang.annotation.After;
+import org.aspectj.lang.annotation.AfterThrowing;
 import org.aspectj.lang.annotation.Around;
 import org.aspectj.lang.annotation.Aspect;
 import org.aspectj.lang.annotation.Before;
@@ -11,7 +12,6 @@ import org.springframework.stereotype.Component;
 import lombok.extern.slf4j.Slf4j;
 
 @Aspect
-@Component
 @Slf4j
 public class LoggingAspect {
 
@@ -28,6 +28,20 @@ public class LoggingAspect {
 		log.info("Method finished: {}", 
 				joinPoint.getSignature().getName());
 	}
+	
+	@AfterThrowing(
+			pointcut="execution(* com.example.aopbank.service.*.*(..))"
+			,throwing = "exception")
+	public void afterThrowing(
+							JoinPoint joinPoint
+							, Throwable exception) {
+		
+		log.error("Method failed: {}",
+				joinPoint.getSignature().getName());
+		
+		log.error("Reason: {}", exception.getMessage());
+	}
+	
 	
 	@Around("execution(* com.example.aopbank.service.*.*(..))")
 	public Object monitorMethodTime(ProceedingJoinPoint joinPoint) throws Throwable {

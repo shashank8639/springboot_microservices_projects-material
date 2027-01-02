@@ -244,6 +244,7 @@ and interview preparation materials.
 | Date | Day | Topics Covered | Notes | Source Code |
 | :--- | :--- | :--- | :--- | :--- |
 | 29 Dec 2026 | Tuesday | Introduction to Logging (Slf4j) and AOP | [Logging & AOP notes](springcourse_material/Spring_AOP_and_Logging_Notes.pdf) | [Project Code](https://github.com/shashank8639/springboot_microservices_projects-material/tree/main/11_spring-aop-bank/src/main/java/com/example/aopbank/aspect) |
+| 30 Dec 2026 | Wednesday | AOP Throwing Returning Pointcut| [Logging & AOP notes](springcourse_material/Spring_AOP_Pointcut_AfterReturning_AfterThrowing.pdf) | [Project Code](https://github.com/shashank8639/springboot_microservices_projects-material/tree/main/11_spring-aop-bank/src/main/java/com/example/aopbank/aspect/LogAspect2.java) |
 
 ---
 
