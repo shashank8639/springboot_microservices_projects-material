@@ -18,7 +18,7 @@ spring:
       mode: always
 
   aop:
-    proxy-target-class: true
+    proxy-target-class: false
 
 logging:
   root: INFO
@@ -37,4 +37,22 @@ logging:
       total-size-cap: 1GB
       clean-history-on-start: true
 
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
 
+  endpoint:
+    health:
+      show-details: always
+
+  info:
+    env:
+      enabled: true
+
+info:
+  app:
+    name: Banking Application
+    version: 1.0.0
+    description: Banking REST API
