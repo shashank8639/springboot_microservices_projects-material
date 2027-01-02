@@ -25,7 +25,7 @@ public class BankService {
     public String deposit(double amount) throws InterruptedException {
 
         if (amount <= 0) {
-            throw new IllegalArgumentException("Invalid amount");
+            throw new IllegalArgumentException("Invalid amount deposit should be positive");
         }
 
         
@@ -35,7 +35,7 @@ public class BankService {
     public String withdraw(double amount) {
 
         if (amount <= 0) {
-            throw new IllegalArgumentException("Invalid amount");
+            throw new IllegalArgumentException("Insufficient Funds");
         }
 
         return "Withdrawn: " + amount;
